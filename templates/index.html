@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preload" href="{{ url_for('static', filename='images/(Menu) LOGO.png') }}" as="image">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/(Menu) MARK.svg') }}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Deadlock Cast</title>
+</head>
+<body class="bg-dark text-light">
+    <div class="container mt-5">
+        <div class="text-center mb-4">
+            <img src="{{ url_for('static', filename='images/(Menu) LOGO.png') }}"
+                 alt="Deadlock Logo"
+                 style="max-width: 400px; opacity:0.9; filter:brightness(1.1) contrast(1.1);"
+            />
+        </div>
+
+        <div class="progress mb-2 mx-auto" style="height: 4px; background: rgba(163,206,210,0.1); width: 32rem;">
+            <div id="timerBar" class="progress-bar" style="width: 0%; background-color: #a3ced2; transition: none;"></div>
+        </div>
+
+        <div id="deadlockCarousel" class="carousel slide carousel-fade">
+            <div class="carousel-inner">
+                {% for hero in heroes %}
+                <div class="carousel-item {{ 'active' if loop.first }}">
+                    <div class="card bg-secondary text-white mx-auto" 
+                         style="width: 32rem; border-color: {{ hero.color }};">
+                        
+                        <div class="image-container">
+                            <img src="{{ url_for('static', filename=hero.image) }}"
+                                 class="card-img-top"
+                                 alt="{{ hero.name }}">
+                        </div>
+
+                        <div class="card-body text-center">
+                            <h3 style="color: {{ hero.color }};">{{ hero.name }}</h3>
+                            <p class="hero-role">
+                                {% for piece in hero.role.split(' - ') %}
+                                    <span class="role-piece">{{ piece }}</span>
+                                    {% if not loop.last %}<span class="role-sep">-</span>{% endif %}
+                                {% endfor %}
+                            </p>
+                        </div>
+                        
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#deadlockCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#deadlockCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <button id="pauseBtn"><i class="bi bi-pause"></i></button>
+    </div>
+
+    <footer class="text-center mt-5 mb-5 opacity-50">
+        <img src="{{ url_for('static', filename='images/(Menu) MARK.png')}}" style="width: 80px;">
+        <p class="hero-role mt-2" style="font-size: 0.6rem;">2026 Deadlock Cast</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        window.addEventListener('load', () => {
+            document.body.classList.add('loaded');
+        });
+    </script>
+
+    <script src="{{ url_for('static', filename='carousel.js') }}"></script>
+</body>
+</html>

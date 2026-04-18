@@ -1,0 +1,230 @@
+[
+    {
+        "name": "Abrams",
+        "role": "Tank - Brawler - Bull-Headed",
+        "image": "images/abrams.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Apollo",
+        "role": "Finesse - Mobility - A Cut Above",
+        "image": "images/apollo.png",
+        "color": "#d2a3a3"
+    },
+    {
+        "name": "Bebop",
+        "role": "Hook - Bomb - Punch",
+        "image": "images/bebop.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Billy",
+        "role": "Punk - Chaotic - G.O.A.T.",
+        "image": "images/billy.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Calico",
+        "role": "Tricksy - Slippery - Burst Damage",
+        "image": "images/calico.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "Celeste",
+        "role": "Performer - Disruptive - Dazzling",
+        "image": "images/celeste.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "The Doorman",
+        "role": "Disorienting - Map Control - Mind Games",
+        "image": "images/doorman.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Drifter",
+        "role": "Stalker - Bloodthirsty - Cruel",
+        "image": "images/drifter.png",
+        "color": "#d2a3a3"
+    },
+    {
+        "name": "Dynamo",
+        "role": "Teamplay - Initiator - Clutch",
+        "image": "images/dynamo.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Graves",
+        "role": "Morbid - Area Denial - Necromancer",
+        "image": "images/graves.png",
+        "color": "#b0d2a3"
+    },
+    {
+        "name": "Grey Talon",
+        "role": "Precision - Hunter - Area Denial",
+        "image": "images/grey_talon.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Haze",
+        "role": "Assassin - Stealthy - Lethal",
+        "image": "images/haze.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Holliday",
+        "role": "Crackshot - Explosive - Apprehender",
+        "image": "images/holliday.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Infernus",
+        "role": "Arsonist - Explosive - Burn Rubber",
+        "image": "images/infernus.png",
+        "color": "#d2a3a3"
+    },
+    {
+        "name": "Ivy",
+        "role": "Team-up - Disruptor - Rock Solid",
+        "image": "images/ivy.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Kelvin",
+        "role": "Protector - Explorer - Ice Cold",
+        "image": "images/kelvin.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Lady Geist",
+        "role": "Lifesteal - Self Damage - Fatale",
+        "image": "images/lady_geist.png",
+        "color": "#b0d2a3"
+    },
+    {
+        "name": "Lash",
+        "role": "Initiator - High Flying - Arrogant",
+        "image": "images/lash.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "McGinnis",
+        "role": "Inventor - Support - Disruption",
+        "image": "images/mcginnis.png",
+        "color": "#cdd2a3"
+    },
+    {
+        "name": "Mina",
+        "role": "Harasser - Nimble - Vexing",
+        "image": "images/mina.png",
+        "color": "#d2a3a3"
+    },
+    {
+        "name": "Mirage",
+        "role": "Bodyguard - Traveller - Focused",
+        "image": "images/mirage.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "Mo & Krill",
+        "role": "Tag-Team - Initiator - Burrower",
+        "image": "images/mo_and_krill.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Paige",
+        "role": "Helpful - Protector - Booksmart",
+        "image": "images/paige.png",
+        "color": "#b0d2a3"
+    },
+    {
+        "name": "Paradox",
+        "role": "Calculated - Disruptor - Tactician",
+        "image": "images/paradox.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "Pocket",
+        "role": "Trickster - Burst Damage - Frogs",
+        "image": "images/pocket.png",
+        "color": "#b0d2a3"
+    },
+    {
+        "name": "Rem",
+        "role": "Helpful - Tiny - zZzzZ",
+        "image": "images/rem.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Seven",
+        "role": "High Voltage - Merciless - Area Denial",
+        "image": "images/seven.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Shiv",
+        "role": "Rage - Bleed - Repeat",
+        "image": "images/shiv.png",
+        "color": "#cdd2a3"
+    },
+    {
+        "name": "Silver",
+        "role": "Feral - Hot Mess - Transformation",
+        "image": "images/silver.png",
+        "color": "#d2a3a3"
+    },
+    {
+        "name": "Sinclair",
+        "role": "Trickster - Copycat - Versatile",
+        "image": "images/sinclair.png",
+        "color": "#cdd2a3"
+    },
+    {
+        "name": "Venator",
+        "role": "Devout - Arms Expert - Tactical",
+        "image": "images/venator.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "Victor",
+        "role": "You - Can't - Kill Me",
+        "image": "images/victor.png",
+        "color": "#cdd2a3"
+    },
+    {
+        "name": "Vindicta",
+        "role": "Sniper - Soaring - One Shot Kill",
+        "image": "images/vindicta.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Viscous",
+        "role": "Evasive - Disruptor - Gooey",
+        "image": "images/viscous.png",
+        "color": "#b0d2a3"
+    },
+    {
+        "name": "Vyper",
+        "role": "Gunner - Slippery - Rat-a-Tat",
+        "image": "images/vyper.png",
+        "color": "#d2c4a3"
+    },
+    {
+        "name": "Warden",
+        "role": "Initiator - Fearless - One Man Army",
+        "image": "images/warden.png",
+        "color": "#a3ced2"
+    },
+    {
+        "name": "Wraith",
+        "role": "Duelist - Isolator - Telekinetic",
+        "image": "images/wraith.png",
+        "color": "#baa3d2"
+    },
+    {
+        "name": "Yamato",
+        "role": "Relentless - Acrobatics - Pursuer",
+        "image": "images/yamato.png",
+        "color": "#d2a3a3"
+    }
+]
